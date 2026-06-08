@@ -214,3 +214,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Marp build outputs (generated in CI; locally with `marp slides -w`)
+slides/*.html
+slides/slides.pdf
+slides/slides-thumb.png
