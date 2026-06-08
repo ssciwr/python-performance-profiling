@@ -2,7 +2,15 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-Sample Python code to accompany the SSC compact course ["Python Performance Profiling"](https://ssciwr.github.io/python-performance-profiling).
+> To make your Python code run faster, you first need to understand where and why it is slow. In this course we will look at how to profile and benchmark the performance of Python code, as well as the compiled cpu and gpu code that gets invoked when you use libraries like numpy or pytorch.
+
+This repo contains the sample Python code to accompany the SSC compact course ["Python Performance Profiling"](https://ssciwr.github.io/python-performance-profiling).
+
+## Slides
+
+[![Course slides](https://ssciwr.github.io/python-performance-profiling/slides-thumb.png)](https://ssciwr.github.io/python-performance-profiling)
+
+[Open slides](https://ssciwr.github.io/python-performance-profiling) | [Download as PDF](https://ssciwr.github.io/python-performance-profiling/slides.pdf)
 
 ## Getting started
 
